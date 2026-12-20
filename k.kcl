@@ -1,6 +1,6 @@
 package {
     name = "stats_arima"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1656 K 自回归预测 (科学计算与智能 / 概率与统计)"
