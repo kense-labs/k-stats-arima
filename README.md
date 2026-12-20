@@ -1,6 +1,6 @@
 # k-stats-arima
 
-K1656 · 自回归预测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1656 · 自回归预测 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一阶自回归 AR(1) 模型拟合与单步预测器，输出自回归系数 phi、截距、平稳性判定与一步预测值。
 
@@ -11,7 +11,7 @@ K1656 · 自回归预测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_arima;`：
 
 ```sh
-k add kense-labs/k-stats-arima --version "^0.1.0"
+k add kense-labs/k-stats-arima --version "^0.1.1"
 k lock
 k audit
 ```
