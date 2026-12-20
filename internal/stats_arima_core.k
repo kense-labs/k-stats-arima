@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_arima_core;
 
 import std;
 

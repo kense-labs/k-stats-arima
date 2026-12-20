@@ -2,7 +2,7 @@ namespace stats_arima;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_arima_core;
 
 struct Ar1Fit {
     ok:         bool = false,
@@ -24,8 +24,8 @@ fn fit_series(xs: const f64[:]) -> Ar1Fit {
     if n < 3 {
         return Ar1Fit { ok: false, rc: 1, .. };
     }
-    let m_prev = core::lag_mean(xs, 0, n - 1);
-    let m_curr = core::lag_mean(xs, 1, n);
+    let m_prev = stats_arima_core::lag_mean(xs, 0, n - 1);
+    let m_curr = stats_arima_core::lag_mean(xs, 1, n);
     var num = 0.0;
     var den = 0.0;
     for i in 1..n {
