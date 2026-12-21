@@ -13,13 +13,13 @@ struct Ar1Fit {
     stationary: bool = false,
 }
 
-fn arima_diagnostic(rc: i64) -> const u8[:] {
+inline fn arima_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 3 time-series points"; }
     return "zero lagged variance";
 }
 
-fn fit_series(xs: const f64[:]) -> Ar1Fit {
+inline fn fit_series(xs: const f64[:]) -> Ar1Fit {
     let n = xs.len;
     if n < 3 {
         return Ar1Fit { ok: false, rc: 1, .. };
